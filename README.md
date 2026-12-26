@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:D946EF,100:258BFF&height=180&section=header&text=Geraldine%20Benialgo&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Estudiante%20avanzada%20de%20Inform%C3%A1tica&descAlignY=60&descSize=18" />
 
@@ -8,7 +9,8 @@
 
 <br/>
 
-**Universidad Nacional del Oeste (UNO)**  
+**Universidad Nacional del Oeste (UNO)**
+
 Licenciatura en Informática · Próxima Analista en Informática
 
 <br/>
@@ -33,7 +35,7 @@ Licenciatura en Informática · Próxima Analista en Informática
 
 Me apasiona la programación, la tecnología y la resolución de problemas. Actualmente estoy enfocada en completar mi formación universitaria y continuar desarrollando mis habilidades para dar mis primeros pasos profesionales en el sector IT.
 
-- 🎓 A 9 materias de completar la carrera (Analista Informatica).
+- 🎓 A 9 materias de completar la carrera (Analista en Informática).
 - 💻 Interesada en desarrollo de software, testing y bases de datos.
 - ✨ Siempre con ganas de aprender, experimentar y crear.
 
@@ -108,16 +110,15 @@ Prácticas de Programación Orientada a Objetos.
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Assembler
+### 📊 Explotación de Datos — R
 
-Prácticas de Arquitectura de Computadores.
+Trabajos prácticos y ejercicios desarrollados durante la materia.
 
-- Programación de bajo nivel.
-- Instrucciones y registros.
-- Memoria y direccionamiento.
-- Resolución de ejercicios prácticos.
+- Programación en R.
+- Ejercicios de explotación de datos.
+- Prácticas de análisis de datos.
 
-<a href="https://github.com/GeraldineGitHub/Assembler">
+<a href="https://github.com/GeraldineGitHub/Trabajos_R">
 <img src="https://img.shields.io/badge/Ver%20proyecto-258BFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -172,3 +173,4 @@ Si querés conocer mis proyectos, compartir conocimientos o conectar profesional
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:258BFF,50:D946EF,100:8A2BE2&height=100&section=footer"/>
 
 </div>
+
