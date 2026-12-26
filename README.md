@@ -1,10 +1,8 @@
- <!-- GitHub Profile README - GeraldineGitHub -->
-
-<div align="center">
+ <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:D946EF,100:258BFF&height=180&section=header&text=Geraldine%20Benialgo&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Estudiante%20avanzada%20de%20Inform%C3%A1tica&descAlignY=60&descSize=18" />
 
-<a href="https://git.io/typing-svg">
+<a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Programaci%C3%B3n+%7C+Tecnolog%C3%ADa+%7C+Soluciones;Aprendiendo%2C+creando+y+creciendo;Construyendo+mi+camino+en+el+mundo+IT" alt="Texto animado" />
 </a>
 
@@ -13,9 +11,17 @@
 **Universidad Nacional del Oeste (UNO)**  
 Licenciatura en Informática · Próxima Analista en Informática
 
-[![GitHub](https://img.shields.io/badge/GitHub-15141B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GeraldineGitHub)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-15141B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/rociobenialgo/)
-[![Email](https://img.shields.io/badge/Email-15141B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:rociobenialgo@gmail.com)
+<br/>
+
+<a href="https://github.com/GeraldineGitHub">
+<img src="https://img.shields.io/badge/GitHub-15141B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/rociobenialgo/">
+<img src="https://img.shields.io/badge/LinkedIn-15141B?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rociobenialgo@gmail.com">
+<img src="https://img.shields.io/badge/Email-15141B?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
 
 </div>
 
@@ -27,22 +33,19 @@ Licenciatura en Informática · Próxima Analista en Informática
 
 Me apasiona la programación, la tecnología y la resolución de problemas. Actualmente estoy enfocada en completar mi formación universitaria y continuar desarrollando mis habilidades para dar mis primeros pasos profesionales en el sector IT.
 
-🎓 A 9 materias de completar la carrera.  
-💻 Interesada en desarrollo de software, testing y bases de datos.  
-✨ Siempre con ganas de aprender, experimentar y crear.
+- 🎓 A 9 materias de completar la carrera.
+- 💻 Interesada en desarrollo de software, testing y bases de datos.
+- ✨ Siempre con ganas de aprender, experimentar y crear.
 
 ---
 
 ## 🎓 Formación académica
 
-<details open>
-<summary><b>Licenciatura en Informática — Universidad Nacional del Oeste</b></summary>
+**Licenciatura en Informática — Universidad Nacional del Oeste**
 
 - En curso.
 - Próxima Analista en Informática.
 - Formación en programación, arquitectura de computadores, bases de datos y otras áreas de informática.
-
-</details>
 
 ---
 
@@ -82,7 +85,7 @@ Me apasiona la programación, la tecnología y la resolución de problemas. Actu
 
 ## 🚀 Proyectos destacados
 
-Actualmente estoy trabajando con proyectos y prácticas académicas que me permiten aplicar los conocimientos adquiridos durante la carrera.
+Proyectos académicos y prácticas de programación que forman parte de mi recorrido en la carrera de Informática.
 
 <table>
 <tr>
@@ -90,33 +93,45 @@ Actualmente estoy trabajando con proyectos y prácticas académicas que me permi
 
 ### 🐍 POO con Python
 
-Programación Orientada a Objetos:
+Prácticas de Programación Orientada a Objetos.
 
 - Clases y objetos.
 - Encapsulamiento, herencia y polimorfismo.
 - Estructuras de datos.
-- Manejo de excepciones y archivos.
+- Excepciones y archivos.
 - Pruebas unitarias.
 
-<a href="https://github.com/GeraldineGitHub?tab=repositories">Ver mis repositorios →</a>
+<a href="https://github.com/GeraldineGitHub/Trabajos_Python">
+<img src="https://img.shields.io/badge/Ver%20proyecto-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚙️ Assembler
 
-Prácticas de Arquitectura de Computadores:
+Prácticas de Arquitectura de Computadores.
 
 - Programación de bajo nivel.
 - Instrucciones y registros.
 - Memoria y direccionamiento.
 - Resolución de ejercicios prácticos.
 
-<a href="https://github.com/GeraldineGitHub?tab=repositories">Ver mis repositorios →</a>
+<a href="https://github.com/GeraldineGitHub/Assembler">
+<img src="https://img.shields.io/badge/Ver%20proyecto-258BFF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<a href="https://github.com/GeraldineGitHub?tab=repositories">
+<img src="https://img.shields.io/badge/Explorar%20todos%20mis%20repositorios-D946EF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
@@ -141,9 +156,11 @@ Si querés conocer mis proyectos, compartir conocimientos o conectar profesional
 <a href="https://www.linkedin.com/in/rociobenialgo/">
 <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="mailto:rociobenialgo@gmail.com">
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=rociobenialgo@gmail.com">
 <img src="https://img.shields.io/badge/Email-Escribime-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
+
 <a href="https://github.com/GeraldineGitHub">
 <img src="https://img.shields.io/badge/GitHub-Mis%20repositorios-8B5CF6?style=for-the-badge&logo=github"/>
 </a>
