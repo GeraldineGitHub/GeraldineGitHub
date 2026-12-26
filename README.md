@@ -33,7 +33,7 @@ Licenciatura en Informática · Próxima Analista en Informática
 
 Me apasiona la programación, la tecnología y la resolución de problemas. Actualmente estoy enfocada en completar mi formación universitaria y continuar desarrollando mis habilidades para dar mis primeros pasos profesionales en el sector IT.
 
-- 🎓 A 9 materias de completar la carrera.
+- 🎓 A 9 materias de completar la carrera (Analista Informatica).
 - 💻 Interesada en desarrollo de software, testing y bases de datos.
 - ✨ Siempre con ganas de aprender, experimentar y crear.
 
